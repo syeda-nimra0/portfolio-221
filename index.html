@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Syeda Nimra | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+  <script defer src="script.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="line"></div>
+    <ul class="social-links">
+      <li><a href="#"><i class="fa-brands fa-discord"></i></a></li>
+      <li><a href="mailto:youremail@gmail.com"><i class="fa-solid fa-envelope"></i></a></li>
+      <li><a href="#"><i class="fa-brands fa-github"></i></a></li>
+      <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+      <li><a href="#"><i class="fa-brands fa-linkedin"></i></a></li>
+    </ul>
+  </aside>
+  <!-- Header -->
+  <!-- <header class="navbar">
+    <div class="logo">Syeda Nimra</div>
+    <nav class="nav-links">
+      <a href="#home"><span class="hash">#</span>home</a>
+      <a href="#projects"><span class="hash">#</span>projects</a>
+      <a href="#about"><span class="hash">#</span>about-me</a>
+      <a href="#contact"><span class="hash">#</span>contact</a>
+    </nav>
+  </header> -->
+
+<header class="navbar">
+  <div class="logo">Syeda Nimra</div>
+
+  <!-- Hamburger Button -->
+  <div class="hamburger" id="hamburger">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+
+  <nav class="nav-links" id="nav-links">
+    <a href="#home"><span class="hash">#</span>home</a>
+    <a href="#projects"><span class="hash">#</span>projects</a>
+    <a href="#about"><span class="hash">#</span>about-me</a>
+    <a href="#contact"><span class="hash">#</span>contact</a>
+  </nav>
+</header>
+
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Syeda Nimra is a <span class="highlight">Web Designer</span> <br>
+        and <span class="highlight">Front-End Developer</span></h1>
+      <p>She crafts responsive websites where technologies meet creativity.</p>
+      <a href="#contact" class="btn">Contact me!!</a>
+    </div>
+
+    <div class="hero-image">
+      <img src="Image_NWz-5hpHgAaWFUCphMU1x.avif" alt="Profile" class="main-img">
+      <img src="squares_XMImQdbBVQvB4ZOfXvZxp.svg" alt="Boxes" class="floating box">
+      <img src="Dots_9Z8gpsBa25XO2AIvUoaPh.svg" alt="Dots" class="floating dots">
+
+      <div class="status-box">
+        <span class="status-icon"></span>
+        <span class="status-text">Currently working on <b>Portfolio</b></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote Section -->
+<!-- <section class="quote-section">
+  <div class="quote-box">
+    <span class="quote-icon top">“</span>
+    <p class="quote-text">With great power comes great electricity bill</p>
+    <span class="quote-icon bottom">”</span>
+    <div class="quote-author">- Dr. Who</div>
+  </div>
+</section> -->
+
+<section class="quote-section hidden">
+  <div class="quote-box">
+    <span class="quote-icon top">“</span>
+    <p class="quote-text">With great power comes great electricity bill</p>
+    <span class="quote-icon bottom">”</span>
+    <span class="quote-author">- Dr. Who</span>
+  </div>
+</section>
+
+<!-- ================== PROJECTS SECTION ================== -->
+<section class="projects" id="projects">
+  <div class="projects-header">
+    <!-- Left side heading -->
+    <h2>
+      <span class="hash">#</span>projects
+      <span class="line"></span>
+    </h2>
+
+    <!-- Right side button -->
+    <a href="all-projects.html" class="btn-viewall">
+      View all <span class="arrow">➜</span>
+    </a>
+  </div>
+
+  <!-- Projects Cards -->
+  <div class="projects-container">
+    <!-- Card 1 -->
+    <div class="project-card">
+      <img src="KV_1X1_b1JOYKLbBEmhGzH7KQbA3.avif" alt="Project 1" class="project-img">
+      <div class="project-tag">Webstudio Ghost Baserow</div>
+      <h3>Project X</h3>
+      <p>Lorem ipsum dolor sit amet</p>
+      <a href="#" class="btn-project">View Project</a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="project-card">
+      <img src="KV_1X1_b1JOYKLbBEmhGzH7KQbA3.avif" alt="Project 2" class="project-img">
+      <div class="project-tag">Webstudio Ghost Baserow</div>
+      <h3>Project Y</h3>
+      <p>Lorem ipsum dolor sit amet</p>
+      <a href="#" class="btn-project">View Project</a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="project-card">
+      <img src="KV_1X1_b1JOYKLbBEmhGzH7KQbA3.avif" alt="Project 3" class="project-img">
+      <div class="project-tag">Webstudio Ghost Baserow</div>
+      <h3>Project Z</h3>
+      <p>Lorem ipsum dolor sit amet</p>
+      <a href="#" class="btn-project">View Project</a>
+    </div>
+  </div>
+</section>
+
+
+  <div class="overlay" id="overlay"></div>
+
+
+</body>
+
+</html>

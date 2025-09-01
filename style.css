@@ -1,0 +1,869 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #282c33;
+  color: #ffffff;
+  font-family: 'Fira Code', monospace;
+  line-height: 1.6;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 20px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sidebar .line {
+  width: 2px;
+  height: 100px;
+  background: #fff;
+  margin-bottom: 20px;
+}
+
+.sidebar .social-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+.sidebar .social-links i {
+  font-size: 22px;
+  color: #fff;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.sidebar .social-links i:hover {
+  transform: rotate(15deg) scale(1.3); /* hover par thoda ghoome aur zoom ho */
+  color: #C778DD; /* hover par purple highlight */
+}
+
+
+/* Navbar */
+.navbar {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 15px;
+  transition: color 0.3s;
+}
+
+
+.nav-links .hash {
+  color: #C778DD;
+}
+
+.nav-links a:hover {
+  color: #C778DD;
+}
+
+.nav-links {
+  transition: right 0.4s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+
+/* Hero Section */
+.hero {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.hero-text .highlight {
+  color: #C778DD;
+}
+
+.hero-text p {
+  margin: 20px 0;
+  color: #b0b0b0;
+  font-size: 14px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 20px;
+  border: 1px solid #C778DD;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #C778DD;
+  color: #282c33;
+}
+
+/* Hero Image */
+.hero-image {
+  position: relative;
+  flex: 1;
+  text-align: center;
+}
+
+.main-img {
+  width: 280px;
+  z-index: 2;
+  position: relative;
+}
+
+.floating {
+  position: absolute;
+  animation: float 6s ease-in-out infinite;
+  opacity: 0.9;
+}
+
+.box {
+  top: 20px;
+  left: 60px;
+  width: 100px;
+}
+
+.dots {
+  bottom: 50px;
+  right: 20px;
+  width: 120px;
+}
+
+/* Status Box */
+.status-box {
+  margin-top: 20px;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #fff;
+  padding: 5px 12px;
+  font-size: 13px;
+}
+
+.status-icon {
+  width: 10px;
+  height: 10px;
+  background: #C778DD;
+  margin-right: 8px;
+}
+
+.status-text {
+  color: #ccc;
+}
+
+.status-text b {
+  color: #fff;
+}
+
+/* Animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+
+/* =========================
+   Responsive Design
+   ========================= */
+@media (max-width: 768px) {
+  /* Hero Section */
+  .hero {
+    flex-direction: column;    /* row se column */
+    text-align: center;        /* text center align */
+    gap: 30px;
+  }
+
+  .hero-text h1 {
+    font-size: 22px;           /* chhoti screen ke liye font size */
+  }
+
+  .hero-text p {
+    font-size: 13px;
+  }
+
+  .hero-image {
+    margin-top: 20px;
+  }
+
+  .main-img {
+    width: 220px;              /* image thodi chhoti */
+  }
+
+  /* Sidebar */
+  .sidebar {
+    left: 10px;                /* thoda andar */
+    top: 10px;
+  }
+
+  .sidebar .line {
+    height: 60px;              /* line chhoti */
+  }
+
+
+  .sidebar .social-links i {
+  font-size: 22px;
+  color: #fff;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.sidebar .social-links i:hover {
+  transform: rotate(15deg) scale(1.3); /* hover par thoda ghoome aur zoom ho */
+  color: #C778DD; /* hover par purple highlight */
+}
+
+.status-box {
+  margin-top: 40px;
+  
+
+}
+
+
+}
+
+@media (max-width: 480px) {
+  .hero-text h1 {
+    font-size: 18px;
+  }
+
+  .btn {
+    padding: 6px 16px;
+    font-size: 13px;
+  }
+
+  .main-img {
+    width: 180px;
+  }
+}
+/* Hamburger Icon (hidden by default) */
+.hamburger {
+  display: none;
+  font-size: 26px;
+  color: #fff;
+  cursor: pointer;
+  z-index: 1100; /* menu ke upar dikhe */
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .nav-links {
+    position: fixed;
+    top: 70px;
+    right: -100%; /* hidden */
+    width: 200px;
+    background: #1e1e24;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+    transition: right 0.3s ease-in-out;
+    z-index: 1000;
+  }
+
+  .nav-links a {
+    display: block;
+    margin: 15px 0;
+    font-size: 16px;
+  }
+
+  /* Menu Links Animation */
+.nav-links a {
+  opacity: 0;
+  transform: translateX(30px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+/* Jab nav active ho */
+.nav-links.active a {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Stagger effect (har ek link delay ke sath) */
+.nav-links.active a:nth-child(1) { transition-delay: 0.1s; }
+.nav-links.active a:nth-child(2) { transition-delay: 0.2s; }
+.nav-links.active a:nth-child(3) { transition-delay: 0.3s; }
+.nav-links.active a:nth-child(4) { transition-delay: 0.4s; }
+
+
+  .nav-links.active {
+    right: 0; /* slide in */
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .nav-links {
+    position: fixed;
+    top: 70px;
+    right: -100%; /* hidden by default */
+    width: 200px;
+    height: auto;
+    background: #1e1e24;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+    transition: right 0.3s ease-in-out;
+    z-index: 1000;
+  }
+
+  .nav-links a {
+    display: block;
+    margin: 15px 0;
+    font-size: 16px;
+  }
+
+  .nav-links.active {
+    right: 0; /* slide in */
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
+
+/* Overlay with animation */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* halka dim */
+  backdrop-filter: blur(5px);      /* blur effect */
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+  z-index: 900;
+}
+
+/* When active */
+.overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Quote Section */
+.quote-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 80px;  /* Hero ke neeche gap */
+  padding: 40px 20px;
+}
+
+.quote-box {
+  position: relative;
+  border: 1px solid #fff;
+  padding: 40px 60px;
+  max-width: 700px;
+  text-align: center;
+  color: #fff;
+  font-family: 'Fira Code', monospace;
+  background-color: #282C33;
+}
+
+/* Opening Quote */
+.quote-icon.top {
+  position: absolute;
+  top: -20px;
+  left: -10px;
+  font-size: 40px;
+  color: #fff;
+  background: #282C33;
+  padding: 0 5px;
+}
+
+/* Closing Quote */
+.quote-icon.bottom {
+  position: absolute;
+  bottom: -20px;
+  right: -10px;
+  font-size: 40px;
+  color: #fff;
+  background: #282C33;
+  padding: 0 5px;
+}
+
+/* Quote Text */
+.quote-text {
+  font-size: 18px;
+  font-weight: 500;
+  color: #fff;
+}
+
+/* Quote Section */
+.quote-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 80px;  /* Hero ke neeche gap */
+  padding: 40px 20px;
+  margin-bottom: 80px;
+}
+
+.quote-box {
+  position: relative;
+  border: 1px solid #fff;
+  padding: 40px 60px;
+  max-width: 700px;
+  text-align: center;
+  color: #fff;
+  font-family: 'Fira Code', monospace;
+  background-color: #282C33;
+}
+
+/* Opening Quote */
+.quote-icon.top {
+  position: absolute;
+  top: -20px;
+  left: -10px;
+  font-size: 40px;
+  color: #fff;
+  background: #282C33;
+  padding: 0 5px;
+}
+
+/* Closing Quote */
+.quote-icon.bottom {
+  position: absolute;
+  bottom: -20px;
+  right: -10px;
+  font-size: 40px;
+  color: #fff;
+  background: #282C33;
+  padding: 0 5px;
+}
+
+/* Quote Text */
+.quote-text {
+  font-size: 18px;
+  font-weight: 500;
+  color: #fff;
+}
+
+/* Author Box */
+.quote-author {
+  position: absolute;
+  bottom: -40px;
+  right: 40px;
+  border: 1px solid #fff;
+  padding: 6px 12px;
+  font-size: 14px;
+  background: #282C33;
+}
+
+/* =========================
+   Responsive Design
+   ========================= */
+@media (max-width: 768px) {
+  .quote-box {
+    padding: 30px 40px;   /* thoda compact */
+  }
+
+  .quote-text {
+    font-size: 16px;      /* text thoda chhota */
+  }
+
+  .quote-icon.top, 
+  .quote-icon.bottom {
+    font-size: 32px;      /* quotes chhote */
+  }
+
+  .quote-author {
+    right: 20px;          /* thoda andar */
+    font-size: 13px;
+    padding: 4px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .quote-box {
+    padding: 20px 25px;
+  }
+
+  .quote-text {
+    font-size: 14px;
+  }
+
+  .quote-icon.top, 
+  .quote-icon.bottom {
+    font-size: 26px;
+  }
+
+  .quote-author {
+    font-size: 12px;
+    right: 15px;
+    bottom: -35px;
+  }
+}
+
+/* Hidden state (before animation) */
+.hidden {
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* Visible state (after scroll) */
+.show {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ================== PROJECTS SECTION ================== */
+.projects {
+  max-width: 1100px;
+  margin: 100px auto;   /* section ke upar neeche gap */
+  padding: 0 40px;
+}
+
+/* Header Row */
+.projects-header {
+  /* display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px; */
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+   margin-bottom: 40px; 
+}
+
+.projects-header h2 {
+  display: flex;
+  align-items: center;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.projects-header .hash {
+  color: #C778DD;
+  margin-right: 5px;
+}
+
+/* .projects-header .line {
+  display: inline-block;
+  flex: 1;
+  height: 1px;
+  background: #C778DD;
+  margin-left: 15px; */
+    /* flex: 1; 
+  height: 1px;
+  background: #C778DD;
+  margin: 0 10px;
+  min-width: 0; 
+} */ 
+
+/* View All Button */
+.btn-viewall {
+  border: 1px solid #fff;
+  color: #fff;
+  text-decoration: none;
+  padding: 6px 14px;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+.btn-viewall:hover {
+  background: #C778DD;
+  border-color: #C778DD;
+  color: #282C33;
+}
+
+/* Projects Cards Layout */
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Card */
+.project-card {
+  border: 1px solid #aaa;
+  padding: 0 0 20px;
+  display: flex;
+  flex-direction: column;
+  background: #282C33;
+}
+
+.project-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-bottom: 1px solid #aaa;
+}
+
+/* Tag (image ke neeche box) */
+.project-tag {
+  font-size: 12px;
+  color: #fff;
+  padding: 8px 12px;
+  border-bottom: 1px solid #aaa;
+}
+
+/* Title */
+.project-card h3 {
+  margin: 15px 12px 5px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Description */     
+.project-card p {
+  margin: 0 12px 20px;
+  font-size: 14px;
+  color: #ccc;  
+}
+
+
+
+/* Button inside card */
+.btn-project {
+  display: block;   /* <-- full width na ho */
+  margin: 0 18px;          /* <-- dono sides se equal gap */
+  padding: 6px 14px;
+  border: 1px solid #C778DD;
+  text-decoration: none;
+  color: #fff;
+  font-size: 13px;
+  transition: 0.3s;
+    /* center button */
+  width: fit-content;           /* <-- confirm karo button shrink ho */
+}
+
+.btn-project:hover {
+  background: #C778DD;
+  color: #282C33;
+}
+
+
+.projects-header .line {
+  display: inline-block;
+  width: 50vw;       /* ya flex:1 use karo agar poora stretch chahiye */
+  height: 1px;
+  background: #C778DD;
+  margin-left: 15px;
+}
+/* ================== Responsive Projects Section ================== */
+@media (max-width: 768px) {
+  .projects-container {
+    grid-template-columns: 1fr; /* har row me ek card */
+    gap: 20px;
+  }
+
+  .project-card {
+    width: 100%;   /* full width */
+  }
+
+  .btn-project {
+    display: inline-block;
+    margin: 0 12px 0;  /* left-right margin equal */
+    padding: 6px 14px;
+    font-size: 14px;
+    width: auto;  /* text ke according size */
+  }
+  
+}
+/* ===== Extra Polish for Projects ===== */
+
+/* 1. Card Hover Effect */
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;  /* 🔥 Zoom image bahar na nikle */
+}
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 6px 18px rgba(199, 120, 221, 0.25); /* Purple glow */
+}
+
+/* 2. Image Hover Zoom */
+.project-card .project-img {
+  transition: transform 0.4s ease;
+}
+.project-card:hover .project-img {
+  transform: scale(1.05);
+}
+
+/* 3. Button Center on Mobile */
+.btn-project {
+  display: block;   /* center button */
+  width: fit-content;
+}
+
+@media (min-width: 768px) {
+  .btn-project {
+    margin-left: 12px;  /* desktop par left aligned */
+    margin-right: 0;
+  }
+}
+
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Line ko flexible rakho */
+.projects-header .line {
+  flex: 1;
+  height: 1px;
+  background: #C778DD;
+  margin: 0 10px;
+  min-width: 30px; /* bohot chhoti na ho */
+}
+
+/* Mobile fix */
+@media (max-width: 768px) {
+  .projects-header {
+    flex-wrap: nowrap;   /* sab ek hi line me */
+  }
+
+  .projects-header h2 {
+    font-size: 18px;
+  }
+
+  .projects-header .line {
+    margin: 0 6px;
+  }
+
+  .btn-viewall {
+    font-size: 12px;
+    padding: 4px 10px;
+    white-space: nowrap;  /* break na ho */
+  }
+}
+
+/* Mobile fix */
+@media (max-width: 768px) {
+
+
+  .projects-header .line {
+    margin: 0 6px;
+    min-width: 0;  /* force shrink */
+  }
+
+
+
+   .projects-header {
+    gap: 6px;            /* thoda kam gap */
+    flex-wrap: nowrap;
+    width: fit-content;
+  }
+
+  .projects-header h2 {
+    font-size: 16px;
+  }
+
+  .btn-viewall {
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+  
+}
+
+
+
+/* ===== FINAL FIX for header alignment ===== */
+.projects-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.projects-header h2 {
+  white-space: nowrap;   /* heading break na ho */
+}
+
+.projects-header .line {
+  flex: 1 1 auto;        /* shrink + grow dono allow */
+  height: 1px;
+  background: #C778DD;
+  margin: 0 10px;
+  min-width: 0;          /* shrink kar sake */
+}
+
+.btn-viewall {
+  border: 1px solid #fff;
+  color: #fff;
+  text-decoration: none;
+  padding: 6px 12px;
+  font-size: 13px;
+  white-space: nowrap;   /* button wrap na ho */
+  flex-shrink: 0;        /* button squeeze na ho */
+}
+
+
+
+
+
+
+
+
+
+/* 
+.btn-project {
+  display: inline-block;
+  margin-left: 12px;
+  padding: 6px 14px;
+  border: 1px solid #C778DD;
+  text-decoration: none;
+  color: #fff;
+  font-size: 13px;
+  transition: 0.3s;
+  width: auto;
+} */
+
+
+
+
+/* optional */
+/* Sidebar ko bilkul sticky banane ke liye */
+/* .sidebar {
+  position: fixed;
+  top: 0;
+  left: 20px;
+  bottom: 0;                 /
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center;   /* icons + line ko center vertically */
+  /* align-items: center;
+  z-index: 1000;             hamesha upar dikhai de */
+/* }  */
